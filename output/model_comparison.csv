@@ -1,0 +1,3 @@
+model,holdout_auc,top_decile_lift,share_of_churners_in_top_20pct
+Logistic regression,0.83,3.22,0.529
+Gradient boosting,0.824,3.21,0.528
